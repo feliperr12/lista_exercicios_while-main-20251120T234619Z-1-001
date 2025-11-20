@@ -1,0 +1,26 @@
+<script>
+    //Problema: Inversão de Número
+    /*
+    Escreva um programa que peça ao usuário um número e inverta sua ordem usando uma estrutura de repetição while.
+    Exemplo:
+    Entrada: 12345
+    Saída: 54321
+    */
+
+
+    // ENTRADA
+    let numero = Number(prompt("Digite um número para inverter:"))
+    let numeroOriginal = numero
+    let numeroInvertido = 0
+
+    // PROCESSAMENTO
+    while (numero > 0) {
+        let resto = numero % 10
+        numeroInvertido = numeroInvertido * 10 + resto
+        numero = Math.floor(numero / 10)
+    }
+    // SAIDA
+    alert(`O número ${numeroOriginal} invertido é ${numeroInvertido}`)
+
+
+</script>

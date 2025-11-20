@@ -1,0 +1,38 @@
+<script>
+    //Problema: Fibonacci
+    /*
+    Pergunte ao usuário quantos números da sequência de Fibonacci deseja obter, usando a estrutura de repetição while.
+    */
+
+
+  
+
+    //ENTRADA
+    let quantidade = Number(prompt("Quantos números da sequência de Fibonacci você quer gerar?"))
+
+    // PROCESSAMENTO
+    let fib1 = 0
+    let fib2 = 1
+    let contador = 2; 
+    let resultado = [fib1, fib2]
+
+    while (contador < quantidade) {
+        let proximo = fib1 + fib2
+        resultado.push(proximo)
+        fib1 = fib2
+        fib2 = proximo
+        contador++
+    }
+
+   
+    if (quantidade === 1) {
+        resultado = [0]
+    } else if (quantidade === 0) {
+        resultado = []
+    }
+
+    // SAIDA
+    alert(`Sequência de Fibonacci (${quantidade} números): ${resultado.join(", ")}`)
+</script>
+
+</script>

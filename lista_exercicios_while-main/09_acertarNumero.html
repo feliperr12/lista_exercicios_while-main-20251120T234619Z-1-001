@@ -1,0 +1,29 @@
+<script>
+    //Problema: Acertar o número
+    /*
+    O computador escolhe um número aleatório de 1 a 30, e o usuário precisa adivinhar. O programa dá dicas ("maior" ou "menor") até acertar.
+    */
+
+
+
+    //ENTRADA
+    let numeroSecreto = Math.floor(Math.random() * 30) + 1
+    let chute = 0
+    let tentativas = 0
+
+    //PROCESSAMENTO
+    while (chute !== numeroSecreto) {
+        chute = Number(prompt("Adivinhe o número (entre 1 e 30):"))
+        tentativas++
+        //SAIDA
+        if (chute > numeroSecreto) {
+            alert("Tente um número menor!")
+        } else if (chute < numeroSecreto) {
+            alert("Tente um número maior!")
+        } else {
+            alert(`Parabéns! Você acertou o número ${numeroSecreto} em ${tentativas} tentativas.`)
+        }
+    }
+</script>
+
+</script>
